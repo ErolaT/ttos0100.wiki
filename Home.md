@@ -15,7 +15,7 @@ Tämä on harjoitustyön etusivu
 * Slack: K8851
 * GitHub: ErolaT
 * Versionumero 0.1
-* [Linkki vaatimusmäärittelyyn]()
+* [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
 
 
 
