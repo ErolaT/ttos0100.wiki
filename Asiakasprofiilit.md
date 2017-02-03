@@ -5,7 +5,7 @@
 * Roope Ruttunen
 * Hän on 30 vuotias opiskelija
 
-* Roope valmistui juuri JAMKista ja on aikeissa tehdä opinnäytetyön, mutta ei ole tulostinta eikä aikaa töiden takia käydä tulostamassa lappujaö.
+* Roope valmistui juuri valmistumassa JAMKista ja on aikeissa tehdä opinnäytetyön, mutta ei ole tulostinta eikä aikaa töiden takia käydä tulostamassa lappujaö.
 
 * Arvo: Kaduntallaaja
 
