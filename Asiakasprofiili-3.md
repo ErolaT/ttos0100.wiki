@@ -2,7 +2,7 @@
 
 ![]()
 
-* Hannu Häkkermään
+* <p style="color: red;">Hannu Häkkermään
 * Hannu on 35 vuotias yksinäinen elämämkoululainen
 * (KEKSI JOTAIN)
 * Arvo: Elämämkoululainen
