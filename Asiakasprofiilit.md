@@ -9,5 +9,10 @@
 
 * Arvo: Kaduntallaaja
 
-## Ryhmä/segmentti:
+### Ryhmä/segmentti:
 
+Asiakas, palvelunkäyttäjä
+
+### Välineet ja vehkeet:
+
+Tietokone ja yhteys internettiin
