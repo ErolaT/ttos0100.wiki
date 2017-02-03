@@ -1,3 +1,13 @@
 # Persoona 1
 
-![](https://cdn.pixabay.com/photo/2012/04/13/16/46/nerd-32821_960_720.png)
+![]()
+
+* Roope Ruttunen
+* Hän on 30 vuotias opiskelija
+
+* Roope valmistui juuri JAMKista ja on aikeissa tehdä opinnäytetyön.
+
+* Arvo: Kaduntallaaja
+
+## Ryhmä/segmentti:
+
