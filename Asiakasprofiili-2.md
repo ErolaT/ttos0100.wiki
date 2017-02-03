@@ -4,8 +4,7 @@
 
 * Risto Röimies
 * Hän on 55 vuotias yrityksen johtaja
-* Hän haluaisi 
-
+* (KEKSI JOTAIN)
 * Arvo: Boss
 
 ### Ryhmä/segmentti:
