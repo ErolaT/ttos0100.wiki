@@ -7,7 +7,7 @@
 
 * Roope valmistui juuri valmistumassa JAMKista ja on aikeissa tehdä opinnäytetyön, mutta ei ole tulostinta eikä aikaa töiden takia käydä tulostamassa lappujaö.
 
-* Arvo: Kaduntallaaja
+* Arvo: Opiskelija
 
 ### Ryhmä/segmentti:
 
