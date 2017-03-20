@@ -38,7 +38,7 @@
 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
-
+![](https://github.com/ErolaT/ttos0100/wiki/Asiakasprofiilit)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
@@ -146,8 +146,6 @@
 # Palvelun/ohjelmiston arkkitehtuuri 
 
 ### Yleinen sijoittelunäkymä (Deployment diagram )
-
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
 
 
 # Arkkitehtuuriin/teknologiaan liityvät vaatimukset
