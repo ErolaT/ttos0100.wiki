@@ -36,7 +36,7 @@ Toni Erola K8851
 
 
 ## Asiakastarina
-
+Roope Ruttunen on saanut työnantajalta opinnäytetyön aiheen sekä koulutusvastaavalta hyväksynnän aiheeseen. Roope kirjoittaa opinnäytetyönsä valmiiksi ja kirjautuu JAMKin opinnäytetyön arviointisovellukseen johon Roope lähettää opinnäytetyönsä tarkastettavaksi. Päivien kuluessa, Roope saa ilmoituksen sähköpostiin, jonka jälkeen kirjautuu sisään sovellukseen lukemaan ohjaajien antamista mahdollisista kirjotusvirheistä sekä muista korjattavista asioista. Roope korjaa tarvittavat virheet ja palauttaa uudestaan sovellukseen korjatun version opinnäytetyöstä. Päivien kuluessa, sovelluksesta tulee ilmoitus sähköpostiin, että opinnäytetyö on mennyt läpi jolloin Roope iloisena valmistuneena kirjautuu sovellukseen lukemaan opinnäytetyöstä annetut arvosanat.
 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
