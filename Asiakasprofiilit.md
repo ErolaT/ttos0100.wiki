@@ -1,6 +1,6 @@
 # Persoona 1
 
-![]()
+![](https://cdn.pixabay.com/photo/2013/07/12/15/19/graduation-149646_960_720.png)
 
 * Roope Ruttunen
 * Hän on 30 vuotias opiskelija
