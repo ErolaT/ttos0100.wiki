@@ -31,6 +31,7 @@
 
 ### Vaatimusmäärittelyn toimittaja
 
+Toni Erola K8851
 
 
 ## Asiakastarina
@@ -38,6 +39,7 @@
 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
+Profiilikuvaukset alla olevassa linkissä:
 [Asiakasprofiilit](https://github.com/ErolaT/ttos0100/wiki/Asiakasprofiilit)
 
 ## Sidosryhmäkuva (Stakeholder map)
