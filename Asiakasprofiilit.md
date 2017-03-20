@@ -19,6 +19,8 @@ Tietokone ja yhteys internettiin
 
 # Persoona 2
 
+![](https://c1.staticflickr.com/1/170/377615155_bb2e416195.jpg)
+
 * Risto Röimies
 * Hän on 55 vuotias yrityksen johtaja
 * (KEKSI JOTAIN)
