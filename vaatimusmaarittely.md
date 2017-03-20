@@ -23,11 +23,12 @@
 
 ### Palvelukuvaus
 
+JAMKin uusi sähköinen opinnäytetyön arviointityökalu, joka toimii sovelluksena jolla pyritään helpottamaan ja nopeuttamaan opinnäytetyön arviointia.
  
 
 ### Vaatimusmäärittelytyön tilaaja
 
-
+Karo Saharinen, koulutusvastaava
 
 ### Vaatimusmäärittelyn toimittaja
 
