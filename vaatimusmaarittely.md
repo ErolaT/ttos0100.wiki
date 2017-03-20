@@ -39,7 +39,7 @@ Toni Erola K8851
 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
-Profiilikuvaukset alla olevassa linkissä:
+Profiilikuvaukset tämän linkin alla:
 [Asiakasprofiilit](https://github.com/ErolaT/ttos0100/wiki/Asiakasprofiilit)
 
 ## Sidosryhmäkuva (Stakeholder map)
