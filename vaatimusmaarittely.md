@@ -38,7 +38,7 @@
 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
-![](https://github.com/ErolaT/ttos0100/wiki/Asiakasprofiilit)
+[Asiakasprofiilit](https://github.com/ErolaT/ttos0100/wiki/Asiakasprofiilit)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
