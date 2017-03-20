@@ -34,7 +34,7 @@ Tietokone
 
 # Persoona 3
 
-*Hannu Häkkermään
+* Hannu Häkkermään
 * Hannu on 35 vuotias yksinäinen elämämkoululainen
 * (KEKSI JOTAIN)
 * Arvo: Elämämkoululainen
