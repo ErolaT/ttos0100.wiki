@@ -36,6 +36,8 @@ Tietokone
 
 # Persoona 3
 
+<img src="https://cdn.pixabay.com/photo/2013/07/12/15/34/computer-150097_960_720.png" width="200" height="200" />
+
 * Hannu Häkkermään
 * Hannu on 35 vuotias yksinäinen elämämkoululainen
 * (KEKSI JOTAIN)
