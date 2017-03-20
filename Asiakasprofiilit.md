@@ -1,6 +1,6 @@
 # Persoona 1
 
-![](https://cdn.pixabay.com/photo/2013/07/12/15/19/graduation-149646_960_720.png =250x250)
+<img src="https://cdn.pixabay.com/photo/2013/07/12/15/19/graduation-149646_960_720.png =250x250" width="200" height="200" />
 
 * Roope Ruttunen
 * Hän on 30 vuotias opiskelija
