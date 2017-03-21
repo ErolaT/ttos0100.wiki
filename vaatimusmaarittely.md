@@ -48,7 +48,7 @@ Profiilikuvaukset tämän linkin alla:
 ![](https://i.imgur.com/ctjc37P.png)
 
 ## Asiakaspolku (Customer Journey)
-![]( ttos0100/UntitledDiagram.png )
+![](ttos0100/UntitledDiagram.png)
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
