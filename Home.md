@@ -14,7 +14,6 @@ Tämä on harjoitustyön etusivu
 * GitHub: ErolaT
 * Versionumero 0.1
 * [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
-![](ttos0100/Untitled Diagram.xml)
 
 
 
