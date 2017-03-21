@@ -49,7 +49,6 @@ Profiilikuvaukset tämän linkin alla:
 
 ## Asiakaspolku (Customer Journey)
 
-ttos0100/Untitled Diagram.xml
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
