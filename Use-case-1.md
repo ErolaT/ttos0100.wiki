@@ -5,7 +5,7 @@ Opiskelija palauttaa opinnäytetyönsä arvioitavaksi.
 ### Laatija: Risto Reipas
 
 * 23.2.2018 / v0.1
-* Opinnäytetyön palautus ja tarkastus
+* Opinnäytetyön palautus
 
 ### Käyttäjäroolit
 
