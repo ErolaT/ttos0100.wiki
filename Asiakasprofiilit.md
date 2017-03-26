@@ -69,6 +69,8 @@ Tietokone ja yhteys internettiin
 
 # Persoona 5
 
+<img src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvdXyIV0sI677IP4klKu2jRntbsXcHPPqZFERlff1ajkPX1D1mIw" widht="200" height="200"/>
+
 * Milla Oppilas
 * Milla on 25 vuotias opiskelija
 * Milla on malli oppilas joka on luvannut auttaa tarkastamaan opinnäytetyön
@@ -83,6 +85,8 @@ Asiakas
 Tietokone ja yhteysinternettiin
 
 # Persoona 6
+
+<img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7Jftct9G1cfJTjlEXfgPibw-Q3e1cit7NRDPPIiov0VHEis5a9A" widht="200" height="200"/>
 
 * Iiro Iso-Herra
 * Iiro on 47 vuotias ammattikorkeakoulun koulutusvastaava
