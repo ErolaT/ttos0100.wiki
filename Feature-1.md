@@ -25,7 +25,7 @@ Opiskelija on saanut opinnäytetyönsä valmiiksi ja palauttaa sen tarkastettava
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Palautuksen kesto ei saa kestää 10 sekuntia enempää
+* Palautuksen jälkeen, kuittaus palautuksesta ei saa kestää 10 sekuntia enempää
 
 ### Ominaisuuteen liittyvät rajaukset
 
