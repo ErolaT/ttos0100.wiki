@@ -9,7 +9,7 @@ Opiskelija on saanut opinnäytetyönsä valmiiksi ja palauttaa sen tarkastettava
 
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
 
-[Use Case 1]()
+[Use Case 1](https://github.com/ErolaT/ttos0100/wiki/Use-case-1)
 
 ### Mahdolliset käyttäjätarinat (User Storys)
 
@@ -32,13 +32,11 @@ Opiskelija on saanut opinnäytetyönsä valmiiksi ja palauttaa sen tarkastettava
 Työn lataamisessa on noudatettava standardia ZZZ123.1
 
 Ominaisuuuteen liittyävät testitapaukset
-Testi 	Testin lähde 	Kuka vastaa
-Testitapaus 1 	Use Case 1 	
-Testitapaus 2 		
-Testitapaus 3 	Use Case 2 	
-Testitapaus 4 	Vaatimus REQ001 	
-Testitapaus 5 		
-Testitapaus 6 		
-Aikataulu
-Status 	
-Hyväksytty/ Hylätty 	-
+| Testi | Testin lähde | Kuka vastaa |
+| :: | :: | :: |
+| :: | :: | :: |
+### Aikataulu
+
+### Status
+ 	
+Hyväksytty
