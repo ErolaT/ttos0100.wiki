@@ -1,33 +1,29 @@
-Ominaisuus XXXXXXX
+# Ominaisuus: Opinnäytetyön palautus
 
-    Ominaisuuden vastuuhenkilö: Marko Polo
-    Status (Ehdotus/Hyväksytty/Hylätty)
+* Ominaisuuden vastuuhenkilö: Risto Reipas
+* Hyväksytty
 
-Kuvaus
+### Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
-Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
+Opiskelija on saanut opinnäytetyönsä valmiiksi ja palauttaa sen tarkastettavaksi ja arvioitavaksi.
 
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
+### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
 
-    Use Case 1
-    Use Case 2
+[Use Case 1]()
 
-Mahdolliset käyttäjätarinat (User Storys)
+### Mahdolliset käyttäjätarinat (User Storys)
 
-    Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon
-    Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa! #3
+* Sovelluksen käyttäjänä haluan että sovellus on yksinkertainen
 
-Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
+### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
-Ominaisuuteen liittyvät toiminnalliset vaatimukset
+### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-    Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-    Tervehdysviesti on pääkäyttäjän muokattavissa
+* Sovelluksessa täytyy olla "Palauta työ"-kohta
 
 Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-    Uuden tervehdysviestin generointi saa kestää < 0.5 s
+
 
 Ominaisuuteen liittyvät rajaukset
 
