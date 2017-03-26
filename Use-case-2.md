@@ -2,6 +2,8 @@
 
 Vertaisopiskelija, arvioija 1 ja arvioija 2 arvioivat työn.
 
+![](https://github.com/ErolaT/ttos0100/blob/master/Untitled%20Diagram.png)
+
 ### Laatija: Risto Reipas
 
 * 23.2.2018 / v0.1
