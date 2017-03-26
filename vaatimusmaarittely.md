@@ -66,7 +66,7 @@ Opiskelija on saanut tilaajalta opinnäytetyön aiheen ja koulutusvastaavalta hy
 
 
 ## Yleiset käyttötapaukset (General Use Cases)
-
+[Opinnäytetyön palautus](https://github.com/ErolaT/ttos0100/wiki/Use-case-1)
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
