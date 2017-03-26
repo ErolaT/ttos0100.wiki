@@ -57,15 +57,15 @@ Pelit ja pensselit
 * Niko Nipottaja
 * Niko on 40 vuotias ammattikorkeakoulun opinnäytetöiden ohjaaja
 * Niko on tarkka ohjaaja joka ei päästä ketään helpolla
-* Arvo: 
+* Arvo: Opettaja, tarkastaja
 
 ### Ryhmä/Segmentti:
 
-Asiakas
+Asiakas, ohjaaja
 
 ### Välineet ja vehkeet:
 
-Tietokone ja yhteys internettiin
+Ammattikorkeakoulun vehkeet
 
 # Persoona 5
 
@@ -78,7 +78,7 @@ Tietokone ja yhteys internettiin
 
 ### Ryhmä/Segmentti: 
 
-Asiakas
+Asiakas, vertainen
 
 ### Välineet ja vehkeet:
 
@@ -95,8 +95,8 @@ Tietokone ja yhteysinternettiin
 
 ### Ryhmä/segmentti:
 
-Asiakas
+Asiakas, koulutusvastaava
 
 ### Välineet ja vehkeet:
 
-Tietokone
+Ammattikorkeakoulun vehkeet
