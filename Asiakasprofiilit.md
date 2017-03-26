@@ -80,7 +80,7 @@ Asiakas
 
 Tietokone ja yhteysinternettiin
 
-Persoona 6
+# Persoona 6
 
 * Iiro Iso-Herra
 * Iiro on 47 vuotias ammattikorkeakoulun koulutusvastaava
