@@ -48,7 +48,7 @@ Profiilikuvaukset tämän linkin alla:
 ![](https://i.imgur.com/ctjc37P.png)
 
 ## Asiakaspolku (Customer Journey)
-Opiskelija on saanut tilaajalta opinnäytetyön aiheen ja koulutusvastaavalta hyväksynnän aiheeseen. Opiskelija työstää opinnäytetyönsä valmiiksi jonka jälkeen siirtyy kirjautumaan opinnäytetyön arviointisovellukseen jonne palauttaa työnsä. Opinnäytetyö tarkistetaan, jos jotain korjattavaa, ohjaajat antavat palautetta työstä jonka jälkeen opiskelija korvaa vaadittavat virheet ja kirjautuu ja palauttaa opinnäytetyönsä uudelleen. Tämä toistetaan niin kauan kunnes tarkistuksessa ei näy puutteita jonka jälkeen valmistuneesta työstä ilmoitetaan sähköpostiin. Opiskelija saa arvosanat työstään. Opiskelija on valmistunut.
+Opiskelija on saanut tilaajalta opinnäytetyön aiheen ja koulutusvastaavalta hyväksynnän aiheeseen. Opiskelija työstää opinnäytetyönsä valmiiksi jonka jälkeen siirtyy kirjautumaan opinnäytetyön arviointisovellukseen jonne palauttaa työnsä. Opinnäytetyö tarkistetaan, jos jotain korjattavaa, ohjaajat antavat palautetta työstä jonka jälkeen opiskelija korvaa vaadittavat virheet ja kirjautuu ja palauttaa opinnäytetyönsä uudelleen. Tämä toistetaan niin kauan kunnes tarkistuksessa ei näy puutteita jonka jälkeen valmistuneesta työstä ilmoitetaan sähköpostiin. Lopullisen arvioinnin antaa ohjaajat, vertaisopiskelija, tilaaja, koulutusvastaava ja opiskelija itse. Opiskelija saa arvosanat työstään. Opiskelija on valmistunut.
 
 ![](https://github.com/ErolaT/ttos0100/blob/master/Journey.png?raw=true)
 
