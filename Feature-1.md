@@ -34,8 +34,8 @@ Työn lataamisessa on noudatettava standardia ZZZ123.1
 ### Ominaisuuuteen liittyävät testitapaukset
 
 | Testi | Testin lähde | Kuka vastaa |
-| :: | :: | :: |
-| :: | :: | :: |
+| :-: | :-: | :-: |
+|  |  |  |
 
 ### Aikataulu
 
