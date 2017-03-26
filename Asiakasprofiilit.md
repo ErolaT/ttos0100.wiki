@@ -49,3 +49,48 @@ Sabotoija
 ### Välineet ja vehkeet:
 
 Pelit ja pensselit
+
+# Persoona 4
+
+* Niko Nipottaja
+* Niko on 40 vuotias ammattikorkeakoulun opinnäytetöiden tarkastaja
+* 
+* Arvo: 
+
+### Ryhmä/Segmentti:
+
+Asiakas
+
+### Välineet ja vehkeet:
+
+Tietokone ja yhteys internettiin
+
+# Persoona 5
+
+* Milla Oppilas
+* Milla on 25 vuotias opiskelija
+* 
+* Arvo: Vertaisopiskelija
+
+### Ryhmä/Segmentti: 
+
+Asiakas
+
+### Välineet ja vehkeet:
+
+Tietokone ja yhteysinternettiin
+
+Persoona 6
+
+* Iiro Iso-Herra
+* Iiro on 47 vuotias ammattikorkeakoulun koulutusvastaava
+* 
+* Arvo: Koulutusvastaava
+
+### Ryhmä/segmentti:
+
+Asiakas
+
+### Välineet ja vehkeet:
+
+Tietokone
