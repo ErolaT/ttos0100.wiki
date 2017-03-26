@@ -9,7 +9,7 @@ Opiskelija on saanut opinnäytetyönsä valmiiksi ja palauttaa sen tarkastettava
 
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
 
-[Use Case 1](https://github.com/ErolaT/ttos0100/wiki/Use-case-1)
+[Use Case 1 / Opinnäytetyön palautus](https://github.com/ErolaT/ttos0100/wiki/Use-case-1)
 
 ### Mahdolliset käyttäjätarinat (User Storys)
 
