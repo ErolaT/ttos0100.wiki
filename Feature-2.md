@@ -33,7 +33,8 @@ Vertaisopiskelija, ohjaaja 1 ja ohjaaja 2 lukevat l채pi viimeisen version opinn�
 
 Arvosanan kirjaamisen on noudatettava standardia ZZZ123.1
 
-Ominaisuuuteen liitty채v채t testitapaukset
+### Ominaisuuuteen liitty채v채t testitapaukset
+
 | Testi | Testin l채hde | Kuka vastaa |
 | :-: | :-: | :-: |
 
