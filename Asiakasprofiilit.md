@@ -53,6 +53,7 @@ Pelit ja pensselit
 # Persoona 4
 
 <img src="http://www.publicdomainpictures.net/pictures/60000/nahled/male-teacher-cartoon.jpg" widht="200" height="200"/>
+
 * Niko Nipottaja
 * Niko on 40 vuotias ammattikorkeakoulun opinnäytetöiden ohjaaja
 * Niko on tarkka ohjaaja joka ei päästä ketään helpolla
