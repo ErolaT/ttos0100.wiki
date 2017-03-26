@@ -37,7 +37,7 @@ Toni Erola K8851
 
 ## Asiakastarina
 
-
+Roope Ruttunen on saanut tilaajalta opinnäytetyön aiheen ja koulutusvastaavalta hyväksynnän aiheeseen. Roope alkaa työstämään opinnäytetyötä kunnes saa sen valmiiksi. Roope siirtyy palauttamaan työn opinnäytetyön arviointisovellukseen. Roope kirjautuu sisään ja palauttaa työn. Päiviä kuluu ja Roope saa sähköpostiin ilmoituksen, että opinnäytetyöstä on tullut kommentteja. Roope kirjautuu uudelleen ja huomaa, että ohjaajat ovat antaneet kommentteja ja parannusehdotuksia opinnäytetyöstä. Roope korjaa tarvittavat korjaukset ja palauttaa työnsä uudelleen. Päiviä kuluu kunnes Roope saa ilmoituksen sähköpostiin opinnäytetyön tuloksesta. Roope kirjautuu sisään ja lukee arvostelut ja on onnellinen kun on valmistunut.
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 Profiilikuvaukset tämän linkin alla:
