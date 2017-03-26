@@ -9,7 +9,7 @@ Vertaisopiskelija, ohjaaja 1 ja ohjaaja 2 lukevat läpi viimeisen version opinn�
 
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
 
-![Use Case 2 / Opinnäytetyön arviointi](https://github.com/ErolaT/ttos0100/wiki/Use-case-2)
+[Use Case 2 / Opinnäytetyön arviointi](https://github.com/ErolaT/ttos0100/wiki/Use-case-2)
 
 ### Mahdolliset käyttäjätarinat (User Storys)
 
