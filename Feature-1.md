@@ -1,6 +1,6 @@
 # Ominaisuus: Opinnäytetyön palautus
 
-* Ominaisuuden vastuuhenkilö: Risto Reipas
+* Ominaisuuden vastuuhenkilö: Riki Hanhi
 * Hyväksytty
 
 ### Kuvaus
