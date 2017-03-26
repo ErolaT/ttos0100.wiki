@@ -48,7 +48,7 @@ Profiilikuvaukset tämän linkin alla:
 ![](https://i.imgur.com/ctjc37P.png)
 
 ## Asiakaspolku (Customer Journey)
-![](https://github.com/ErolaT/ttos0100/blob/master/Asiakaspolku.xml)
+![]( ttos0100/Journey.png )
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
