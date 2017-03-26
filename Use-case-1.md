@@ -1,6 +1,7 @@
 # Opinnäytetyön palautus
 
 Opiskelija palauttaa opinnäytetyönsä arvioitavaksi.
+![]()
 
 ### Laatija: Risto Reipas
 
@@ -10,7 +11,7 @@ Opiskelija palauttaa opinnäytetyönsä arvioitavaksi.
 ### Käyttäjäroolit
 
 * rooli 1 Opiskelija Luku- ja kirjoitusoikeudet
-* rooli 2 Arvioija Luku- ja kirjoitusoikeudet
+* rooli 2 Ohjaaja Luku- ja kirjoitusoikeudet
 
 ### Esitiedot/ehdot
 
