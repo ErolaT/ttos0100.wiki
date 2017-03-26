@@ -23,13 +23,13 @@ Opiskelija on saanut opinnäytetyönsä valmiiksi ja palauttaa sen tarkastettava
 
 * Sovelluksessa täytyy olla "Palauta työ"-kohta
 
-Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
+### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-
+* Palautuksen kesto ei saa kestää 10 sekuntia enempää
 
 Ominaisuuteen liittyvät rajaukset
 
-    Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+Työn lataamisessa on noudatettava standardia ZZZ123.1
 
 Ominaisuuuteen liittyävät testitapaukset
 Testi 	Testin lähde 	Kuka vastaa
