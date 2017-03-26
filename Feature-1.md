@@ -27,7 +27,7 @@ Opiskelija on saanut opinnäytetyönsä valmiiksi ja palauttaa sen tarkastettava
 
 * Palautuksen kesto ei saa kestää 10 sekuntia enempää
 
-Ominaisuuteen liittyvät rajaukset
+### Ominaisuuteen liittyvät rajaukset
 
 Työn lataamisessa on noudatettava standardia ZZZ123.1
 
