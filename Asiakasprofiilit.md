@@ -23,7 +23,7 @@ Tietokone ja yhteys internettiin
 
 * Risto Röimies
 * Hän on 55 vuotias yrityksen johtaja
-* (KEKSI JOTAIN)
+* Ristolla on yritykselleen uusi mahtava jonka hän haluaisi toteuttaa ja haluaisi tarjota sitä valmistuvalle opiskelijalle
 * Arvo: Boss
 
 ### Ryhmä/segmentti:
@@ -40,7 +40,7 @@ Tietokone
 
 * Hannu Häkkermään
 * Hannu on 35 vuotias yksinäinen elämämkoululainen
-* (KEKSI JOTAIN)
+* Hannu on haluaa tehdä tuhoa ja pilata järjestelmiä huvikseen
 * Arvo: Elämämkoululainen
 
 ### Ryhmä/segmentti:
@@ -52,9 +52,10 @@ Pelit ja pensselit
 
 # Persoona 4
 
+<img src="http://www.publicdomainpictures.net/pictures/60000/nahled/male-teacher-cartoon.jpg" widht="200" height="200"/>
 * Niko Nipottaja
-* Niko on 40 vuotias ammattikorkeakoulun opinnäytetöiden tarkastaja
-* 
+* Niko on 40 vuotias ammattikorkeakoulun opinnäytetöiden ohjaaja
+* Niko on tarkka ohjaaja joka ei päästä ketään helpolla
 * Arvo: 
 
 ### Ryhmä/Segmentti:
@@ -69,7 +70,7 @@ Tietokone ja yhteys internettiin
 
 * Milla Oppilas
 * Milla on 25 vuotias opiskelija
-* 
+* Milla on malli oppilas joka on luvannut auttaa tarkastamaan opinnäytetyön
 * Arvo: Vertaisopiskelija
 
 ### Ryhmä/Segmentti: 
@@ -84,7 +85,7 @@ Tietokone ja yhteysinternettiin
 
 * Iiro Iso-Herra
 * Iiro on 47 vuotias ammattikorkeakoulun koulutusvastaava
-* 
+* Iiro hyväksyy tai hylkää ehdotukset sekä paimentaa ohjaajia töihin
 * Arvo: Koulutusvastaava
 
 ### Ryhmä/segmentti:
