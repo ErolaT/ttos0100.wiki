@@ -25,11 +25,11 @@ Vertaisopiskelija, ohjaaja 1 ja ohjaaja 2 lukevat läpi viimeisen version opinn�
 * Sovelluksen täytyy ilmoittaa jos virhe tapahtuu
 * Sovelluksen täytyy kirjata arvosana heti palvelimelle
 
-Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
+### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
 * Numeroa vastaava arvosana täytyy näkyä
 
-Ominaisuuteen liittyvät rajaukset
+### Ominaisuuteen liittyvät rajaukset
 
 Arvosanan kirjaamisen on noudatettava standardia ZZZ123.1
 
