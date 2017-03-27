@@ -133,9 +133,9 @@ Opiskelija on saanut tilaajalta opinnäytetyön aiheen ja koulutusvastaavalta hy
 
 | Ominaisuus |
 | :-: |
-| [Ominaisuus 1](https://github.com/ErolaT/ttos0100/wiki/Feature-1) |
-| [Ominaisuus 2](https://github.com/ErolaT/ttos0100/wiki/Feature-2) |
-| [Ominaisuus 3]() |
+| [Ominaisuus 1 / Opinnäytetyön palautus](https://github.com/ErolaT/ttos0100/wiki/Feature-1) |
+| [Ominaisuus 2 / Opinnäytetyön arviointi](https://github.com/ErolaT/ttos0100/wiki/Feature-2) |
+| [Ominaisuus 3 / Ohjeet](https://github.com/ErolaT/ttos0100/wiki/Feature-3) |
 
 
 
