@@ -17,7 +17,7 @@ Opiskelija on saanut opinnäytetyönsä valmiiksi ja palauttaa sen tarkastettava
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
-![](https://github.com/ErolaT/ttos0100/blob/master/aaaaa.PNG?raw=true)
+![](https://github.com/ErolaT/ttos0100/blob/master/A.PNG)
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
