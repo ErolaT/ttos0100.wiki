@@ -1,4 +1,4 @@
-# Ominaisuus: Help ikkuna
+# Ominaisuus: Ohjeet
 
 * Ominaisuuden vastuuhenkilö: Riki Hanhi
 * Hyväksytty
