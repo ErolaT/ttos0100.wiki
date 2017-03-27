@@ -1,0 +1,35 @@
+# Ominaisuus: Help ikkuna
+
+* Ominaisuuden vastuuhenkilö: Riki Hanhi
+* Hyväksytty
+
+### Kuvaus
+
+Sovelluksen käytön kanssa on ongelmia ja tarvitaan ohjeita
+
+### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
+
+![](https://github.com/ErolaT/ttos0100/blob/master/C.PNG)
+
+### Ominaisuuteen liittyvät toiminnalliset vaatimukset
+
+* Sovelluksessa täytyy olla linkki sovelluksen käytön ohjeisiin
+
+### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
+
+* Fontti täytyy olla selkeä
+
+### Ominaisuuteen liittyvät rajaukset
+
+Ohjeissa on noudatettava standardia ZZZ123.1
+
+### Ominaisuuuteen liittyävät testitapaukset
+
+| Testi | Testin lähde | Kuka vastaa |
+| :-: | :-: | :-: |
+
+Aikataulu
+
+### Status 	
+
+Hyväksytty
