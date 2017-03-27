@@ -128,6 +128,7 @@ Opiskelija on saanut tilaajalta opinnäytetyön aiheen ja koulutusvastaavalta hy
 
 ## Palvelu MockUp-prototyyppi
 
+[Prototyyppi](https://www.fluidui.com/editor/live/preview/p_1ZpFEF9R2XMcveQ5ywTCd15eiHLAWEWP.1490647720120)
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
