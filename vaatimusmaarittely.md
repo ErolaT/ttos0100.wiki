@@ -52,19 +52,6 @@ Opiskelija on saanut tilaajalta opinnäytetyön aiheen ja koulutusvastaavalta hy
 
 ![](https://github.com/ErolaT/ttos0100/blob/master/Journey.png?raw=true)
 
-## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
-
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| GENREQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-
-
-
 ## Yleiset käyttötapaukset (General Use Cases)
 
 | Use caset |
@@ -76,13 +63,18 @@ Opiskelija on saanut tilaajalta opinnäytetyön aiheen ja koulutusvastaavalta hy
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| Id | Vaatimuksen kuvaus |
+|:-:|:-:|
+| REQ001 | Sovelluksessa täytyy olla "help" painike | 
+| REQ002 | Sovelluksen tulee kuitata palautus | 
+| REQ003 | Sovelluksen täytyy lähettää palautuksesta ilmoitus sähköpostitse ohjaajille | 
+| REQ004 | Sovellukseen täytyy kirjautua ensin ennen palautusta |
+| REQ005 | Oppilaalla täytyy olla mahdollisuus poistaa opinnäytetyö ennen käsittelyä |
+| REQ006 | Oppilaan pitää pystyä seuraamaan arvioinnin tilaa | 
+| REQ007 | Oppilaan pitää pystyä kirjaamaan tilaajan tiedot | 
+| REQ008 | Ohjaajien pitää pystyä lähettämään palautetta | 
+| REQ009 | Sovellukseen voi ladata Word-tiedoston tai pdf-tiedoston |
+| REQ010 | Käyttäjän täytyy pystyä muuttamaan salasana |
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
