@@ -67,6 +67,8 @@ Opiskelija on saanut tilaajalta opinnäytetyön aiheen ja koulutusvastaavalta hy
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
+| Use caset |
+| :-: |
 | [Opinnäytetyön palautus](https://github.com/ErolaT/ttos0100/wiki/Use-case-1) |
 | [Opinnäytetyön arivointi](https://github.com/ErolaT/ttos0100/wiki/Use-case-2) |
 
