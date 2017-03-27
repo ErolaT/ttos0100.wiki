@@ -90,14 +90,14 @@ Opiskelija on saanut tilaajalta opinnäytetyön aiheen ja koulutusvastaavalta hy
 ### Suorituskyky? (Performance)
 
 | Id | Vaatimuksen kuvaus |
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|
 | REQ00x | Ruuhkanhallinta vaaditaan | 
 | REQ00x | Viive ei saa ylittää 500ms |
 
 ### Tietoturva?
 
 | Id | Vaatimuksen kuvaus |
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|
 | REQ00x | Yhteyden täytyy olla salattu |
 | REQ00x | Todennus kaksivaiheinen |
 
