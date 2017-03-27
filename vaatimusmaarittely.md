@@ -69,7 +69,7 @@ Opiskelija on saanut tilaajalta opinnäytetyön aiheen ja koulutusvastaavalta hy
 
 | Use caset |
 | :-: |
-| [Opinnäytetyön palautus](https://github.com/ErolaT/ttos0100/wiki/Use-case-1) |
+| [Opinnäytetyön palautus](https://github.com/ErolaT/ttos0100/wiki/Use-case-1)  ![](https://github.com/ErolaT/ttos0100/blob/master/Untitled%20Diagram2.png) |
 | [Opinnäytetyön arivointi](https://github.com/ErolaT/ttos0100/wiki/Use-case-2) |
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
