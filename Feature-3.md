@@ -7,6 +7,11 @@
 
 Sovelluksen käytön kanssa on ongelmia ja tarvitaan ohjeita
 
+### Mahdolliset käyttäjätarinat (User Storys)
+
+* En osaa kirjautua sovellukseen, mitä teen?
+* Unohdin salasanani, mitä teen?
+
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
 ![](https://github.com/ErolaT/ttos0100/blob/master/C.PNG)
