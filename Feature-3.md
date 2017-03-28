@@ -11,6 +11,8 @@ Sovelluksen käytön kanssa on ongelmia ja tarvitaan ohjeita
 
 * En osaa kirjautua sovellukseen, mitä teen?
 * Unohdin salasanani, mitä teen?
+* En osaa käyttää sovellusta, mitä teen?
+* En osaa palauttaa opinnäytetyötä, mitä teen?
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
