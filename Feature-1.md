@@ -13,7 +13,9 @@ Opiskelija on saanut opinnäytetyönsä valmiiksi ja palauttaa sen tarkastettava
 
 ### Mahdolliset käyttäjätarinat (User Storys)
 
-* Sovelluksen käyttäjänä haluan että sovellus on yksinkertainen
+* Sovelluksen käyttäjänä haluan että palautus on yksinkertaista
+* Käyttäjänä haluan palauttaa pdf tai docx tiedoston
+* Käyttäjänä haluan nopean kuittauksen
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
