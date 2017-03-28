@@ -6,7 +6,7 @@
 
 ### Päivityshistoria
 
-    versio 0.1 - 15.03.2017 - Hörö - testitapaus luotu
+* versio 0.1 - 15.03.2017 - Hörö - testitapaus luotu
 
 ### Testitapauksen kuvaus
 
