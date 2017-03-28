@@ -33,9 +33,9 @@ Työn lataamisessa on noudatettava standardia ZZZ123.1
 
 ### Ominaisuuuteen liittyävät testitapaukset
 
-| Testi | Testin lähde |
-| :-: | :-: |
-| X | [Testaus / Opinnäytetyön palautus](https://github.com/ErolaT/ttos0100/wiki/Testitapaus-2) | 
+| Testi | Testin lähde | Kuka vastaa? |
+| :-: | :-: | :-: |
+| X | [Testitapaus 2](https://github.com/ErolaT/ttos0100/wiki/Testitapaus-2) | Henkka Hörö |
 
 ### Aikataulu
 
