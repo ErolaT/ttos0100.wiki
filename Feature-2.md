@@ -37,7 +37,7 @@ Arvosanan kirjaamisen on noudatettava standardia ZZZ123.1
 
 | Testi | Testin lähde | Kuka vastaa |
 | :-: | :-: | :-: |
-| X | [Testitapaus 4](https://github.com/ErolaT/ttos0100/wiki/Testitapaus-4) | Teemu Hörö |
+| X | [Testitapaus 4](https://github.com/ErolaT/ttos0100/wiki/Testitapaus-4) | Henkka Hörö |
 
 Aikataulu
 
