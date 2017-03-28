@@ -1,0 +1,1 @@
+![](https://github.com/ErolaT/ttos0100/blob/master/Viestiyhteyskaavio.PNG)
