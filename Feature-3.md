@@ -32,6 +32,7 @@ Ohjeissa on noudatettava standardia ZZZ123.1
 
 | Testi | Testin lähde | Kuka vastaa |
 | :-: | :-: | :-: |
+| X | [Testitapaus 5](https://github.com/ErolaT/ttos0100/wiki/Testitapaus-5) | Henkka Hörö |
 
 Aikataulu
 
