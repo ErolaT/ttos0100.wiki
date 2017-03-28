@@ -30,7 +30,7 @@ Käyttäjä ei tiedä miten toimia
 3. Step
 * Help/Ohje ikkuna avautuu
 4. Step
-* Suoritetaan epäselvä toimenpide
+* Etsitään epäselvään toimenpiteeseen ohjeet
 
 ### Huomioitava testin aikana
 
