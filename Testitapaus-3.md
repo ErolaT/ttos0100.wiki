@@ -1,45 +1,44 @@
-Testitapaus ID : TCID1234
+# Testitapaus ID : TCID1234
 
-    Testitapauksen suunnittelija: xxxx
-    Testitapauksen hyväksyjä: xx
-    Luontipvm : 26.0x.20xx
+* Testitapauksen suunnittelija: Henkka Hörö
+* Testitapauksen hyväksyjä: Teemu Testimies
+* Luontipvm : 6.03.2017
 
-Päivityshistoria
+### Päivityshistoria
 
-    versio 0.1 - 26.0x.20xx - Narsuman - testitapaus luotu
+* versio 0.1 - 6.03.2017 - Hörö - testitapaus luotu
 
-Testitapauksen kuvaus
+### Testitapauksen kuvaus
 
-Mitä pyritään tarkistamaan/testaamaan?
-Lähde testille
+Testataan sovelluksen toimivuus eri selaimilla
 
-Minkä pohjalta testi on suunniteltu?
+### Lähde testille
 
-    vaatimus,ominaisuus,
+* REQ005 Sovelluksen täytyy toimia eri selaimilla
 
-Alkutilanne (Pre-state):
+### Alkutilanne (Pre-state):
 
-    Mitä pitää olla valmiina ennen testin suorittamista?
+Koneella on eri selaimia
 
-Testiaskeleet (Test Steps)
+### Testiaskeleet (Test Steps)
 
-Askel ja odotettu tulos
+1. Step
+* Siirrytään selaimella(x) sovellukseen
+2. Step
+* Kirjaudutaan selaimella sovellukseen
+3. Step
+* Testataan ominaisuuksia sekä ulkoasua
+4. Step
+* Kirjaudutaan ulos
 
-    Step
-    Step
-    Step
-    Step
-    Step
-    Step
-    Step
-    Step
+### Huomioitava testin aikana
 
-Huomioitava testin aikana
+* Varmista nettiyhteys
 
-    Huomio 1
+### Testin lopputilanne (End-State)
 
-Testin lopputilanne (End-State)
-Testin "tuomio"/tulos (Pass/Fail Criteria):
+* Kirjautuminen ja ominaisuudet toimii eri selaimilla
 
-    PASS:
-    FAIL:
+### Testin "tuomio"/tulos (Pass/Fail Criteria):
+
+* PASS
