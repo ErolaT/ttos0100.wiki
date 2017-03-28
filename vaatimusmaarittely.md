@@ -121,10 +121,10 @@ Opiskelija on saanut tilaajalta opinnäytetyön aiheen ja koulutusvastaavalta hy
 
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
-| REQ00x | Vaatimus? |
-| REQ00x | Vaatimus? |
-| REQ00x | Vaatimus? |
-| REQ00x | Vaatimus? |
-| REQ00x | Vaatimus? |
+| REQ00x | [Testi 1 / Kirjautuminen](https://github.com/ErolaT/ttos0100/wiki/Testitapaus-1) |
+| REQ00x | [Testi 2 / Työn palautus](https://github.com/ErolaT/ttos0100/wiki/Testitapaus-2) |
+| REQ00x | [Testi 3 / Toimivuus eri selaimilla](https://github.com/ErolaT/ttos0100/wiki/Testitapaus-3) |
+| REQ00x | [Testi 4 / Arvosanan kirjaus](https://github.com/ErolaT/ttos0100/wiki/Testitapaus-4) |
+| REQ00x | [Testi 5 / Ohjeet](https://github.com/ErolaT/ttos0100/wiki/Testitapaus-5) |
 
 
