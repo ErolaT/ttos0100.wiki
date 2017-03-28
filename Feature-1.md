@@ -35,7 +35,7 @@ Työn lataamisessa on noudatettava standardia ZZZ123.1
 
 | Testi | Testin lähde |
 | :-: | :-: |
-|  | [Testaus / Opinnäytetyön palautus](https://github.com/ErolaT/ttos0100/wiki/Testitapaus-2) | 
+| X | [Testaus / Opinnäytetyön palautus](https://github.com/ErolaT/ttos0100/wiki/Testitapaus-2) | 
 
 ### Aikataulu
 
