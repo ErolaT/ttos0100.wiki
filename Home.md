@@ -3,7 +3,7 @@ TTOS0100 Kurssin harjoitustyö HT0
 Tämä on harjoitustyön etusivu
 
 
-# XXXX-palvelun vaatimusmäärittely
+# Opinnäytetyön arviointityökalu-sovelluksen vaatimusmäärittely
 
 
 <img src="https://cdn.pixabay.com/photo/2012/04/25/00/29/monkey-41365_960_720.png" width="200" height="200" />
