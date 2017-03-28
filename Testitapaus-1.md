@@ -17,7 +17,6 @@ Testataan sovelluksen kirjautumista
 Vaatimus:
 
 * REQ004 Sovellukseen täytyy kirjautua ensin ennen palautusta
-* NREQ002 Sovelluksen täytyy toimia kellonajasta riippumatta
 
 ### Alkutilanne (Pre-state):
 
