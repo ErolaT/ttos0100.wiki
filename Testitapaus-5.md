@@ -1,45 +1,45 @@
-Testitapaus ID : TCID1234
+# Testitapaus ID : TCID1234
 
-    Testitapauksen suunnittelija: xxxx
-    Testitapauksen hyväksyjä: xx
-    Luontipvm : 26.0x.20xx
+* Testitapauksen suunnittelija: Henkka Hörö
+* Testitapauksen hyväksyjä: Teemu Testimies
+* Luontipvm : 15.03.2017
 
-Päivityshistoria
+### Päivityshistoria
 
-    versio 0.1 - 26.0x.20xx - Narsuman - testitapaus luotu
+    versio 0.1 - 15.03.2017 - Hörö - testitapaus luotu
 
-Testitapauksen kuvaus
+### Testitapauksen kuvaus
 
-Mitä pyritään tarkistamaan/testaamaan?
-Lähde testille
+Testataan sovellusta kun käyttäjä ei tiedä mitä tehdä
 
-Minkä pohjalta testi on suunniteltu?
+### Lähde testille
 
-    vaatimus,ominaisuus,
+* [Feature 3 / Ohjeet](https://github.com/ErolaT/ttos0100/wiki/Feature-3)
+* REQ001 Sovelluksessa täytyy olla "help" painike
 
-Alkutilanne (Pre-state):
+### Alkutilanne (Pre-state):
 
-    Mitä pitää olla valmiina ennen testin suorittamista?
+Käyttäjä ei tiedä miten toimia
 
-Testiaskeleet (Test Steps)
+### Testiaskeleet (Test Steps)
 
-Askel ja odotettu tulos
+1. Step
+* Käyttäjä ei tiedä miten toimia
+2. Step
+* Painetaan "Help" painiketta
+3. Step
+* Help/Ohje ikkuna avautuu
+4. Step
+* Suoritetaan epäselvä toimenpide
 
-    Step
-    Step
-    Step
-    Step
-    Step
-    Step
-    Step
-    Step
+### Huomioitava testin aikana
 
-Huomioitava testin aikana
+* "Help" painikkeen täytyy olla näkyvissä
 
-    Huomio 1
+### Testin lopputilanne (End-State)
 
-Testin lopputilanne (End-State)
-Testin "tuomio"/tulos (Pass/Fail Criteria):
+* Ominaisuus toimii moitteettomasti
 
-    PASS:
-    FAIL:
+### Testin "tuomio"/tulos (Pass/Fail Criteria):
+
+* PASS
