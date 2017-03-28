@@ -69,7 +69,7 @@ Opiskelija on saanut tilaajalta opinnäytetyön aiheen ja koulutusvastaavalta hy
 | REQ002 | Sovelluksen tulee kuitata palautus | 
 | REQ003 | Sovelluksen täytyy lähettää palautuksesta ilmoitus sähköpostitse ohjaajille | 
 | REQ004 | Sovellukseen täytyy kirjautua ensin ennen palautusta |
-| REQ005 | Oppilaalla täytyy olla mahdollisuus poistaa opinnäytetyö ennen käsittelyä |
+| REQ005 | Sovelluksen täytyy toimia eri selaimilla |
 | REQ006 | Oppilaan pitää pystyä seuraamaan arvioinnin tilaa | 
 | REQ007 | Oppilaan pitää pystyä kirjaamaan tilaajan tiedot | 
 | REQ008 | Ohjaajien pitää pystyä lähettämään palautetta | 
