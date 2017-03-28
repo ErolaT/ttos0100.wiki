@@ -5,17 +5,15 @@
 
 * [Asiakastarina](#asiakastarina)
 * [Sidosryhmät ja profiilikuvaukset](#sidosryhmät-stakeholders-ja-profiilikuvaukset-profile-descriptions)
-* [Sidosryhmäkuva](#sidosryhm%C3%A4t-stakeholders-ja-profiilikuvaukset-profile-descriptions)
-* [Asiakaspolku]()
-* [Yleinen käyttötapaus]()
-* [Yleiset toiminnalliset vaatimukset]()
-* [Yleiset ei-toiminnalliset vaatimukset]()
-* [Palvelu MockUp]()
-* [Tärkeimmät ominaisuudet]()
-* [Julkaisun suunnitelma]()
-* [Palvelun/ohjelmiston arkkitehtuuri]()
-* [Testaus ja laadunvarmistus]()
-* [Lähteet]()
+* [Sidosryhmäkuva](#sidosryhmäkuva-stakeholder-map)
+* [Asiakaspolku](#asiakaspolku-customer-journey)
+* [Yleinen käyttötapaus](#yleiset-käyttötapaukset-general-use-cases)
+* [Yleiset toiminnalliset vaatimukset](#palveluun-liittyvät-toiminnalliset-vaatimukset-functional-requirements)
+* [Yleiset ei-toiminnalliset vaatimukset](#palveluun-liittyvät-ei-toiminnalliset-vaatimukset-non-functional-requirements)
+* [Palvelu MockUp](#palvelu-mockup-prototyyppi)
+* [Touchpoint](#touchpoint)
+* [Tärkeimmät ominaisuudet](#tärkeimmät-tunnistetut-ominaisuudet-features)
+* [Testitulokset](#testitulokset)
 
 ## Johdatus
 
@@ -117,7 +115,7 @@ Opiskelija on saanut tilaajalta opinnäytetyön aiheen ja koulutusvastaavalta hy
 | [Ominaisuus 2 / Opinnäytetyön arviointi](https://github.com/ErolaT/ttos0100/wiki/Feature-2) |
 | [Ominaisuus 3 / Ohjeet](https://github.com/ErolaT/ttos0100/wiki/Feature-3) |
 
-# Testauksen vaatimukset (Testing requirements)
+## Testitulokset
 
 ### Testattavuus
 
