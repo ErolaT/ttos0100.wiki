@@ -1,45 +1,48 @@
-Testitapaus ID : TCID1234
+# Testitapaus ID : TCID1234
 
-    Testitapauksen suunnittelija: xxxx
-    Testitapauksen hyväksyjä: xx
-    Luontipvm : 26.0x.20xx
+* Testitapauksen suunnittelija: Henkka Hörö
+* Testitapauksen hyväksyjä: Teemu Testaaja
+* Luontipvm : 2.03.2017
 
-Päivityshistoria
+### Päivityshistoria
 
-    versio 0.1 - 26.0x.20xx - Narsuman - testitapaus luotu
+* versio 0.1 - 2.03.2017 - Hörö - testitapaus luotu
 
-Testitapauksen kuvaus
+### Testitapauksen kuvaus
 
-Mitä pyritään tarkistamaan/testaamaan?
+Tiedoston palautuksen testaus
+
+### Mitä pyritään tarkistamaan/testaamaan?
 Lähde testille
 
-Minkä pohjalta testi on suunniteltu?
+* REQ009 Sovellukseen voi ladata Word-tiedoston tai pdf-tiedoston
+* [Feature 1 / Opinnäytetyön palautus](https://github.com/ErolaT/ttos0100/wiki/Feature-1)
 
-    vaatimus,ominaisuus,
+### Alkutilanne (Pre-state):
 
-Alkutilanne (Pre-state):
+* Sovellukseen on kirjauduttu
 
-    Mitä pitää olla valmiina ennen testin suorittamista?
+### Testiaskeleet (Test Steps)
 
-Testiaskeleet (Test Steps)
+1. Step
+* Käyttäjä siirtyy "Palauta opinnäytetyö" kohtaan
+2. Step
+* Käyttäjä valitsee palautettavan tiedoston koneelta
+3. Step
+* Käyttäjä lataa tiedoston koneelta
+4. Step
+* Tiedosto ladattu
+5. Step
+* Automaattinen kuittaus palautuksesta tarvittaville osapuolille
 
-Askel ja odotettu tulos
+### Huomioitava testin aikana
 
-    Step
-    Step
-    Step
-    Step
-    Step
-    Step
-    Step
-    Step
+* Jos siirrossa ilmeni virhe, pyytää sovellus päivittämään sivun ja yrittämään uudellen
 
-Huomioitava testin aikana
+### Testin lopputilanne (End-State)
 
-    Huomio 1
+* Testi sujui moitteettomasti ilman virheitä
 
-Testin lopputilanne (End-State)
-Testin "tuomio"/tulos (Pass/Fail Criteria):
+### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-    PASS:
-    FAIL:
+* PASS
