@@ -11,7 +11,7 @@
 * [Yleiset toiminnalliset vaatimukset](#palveluun-liittyvät-toiminnalliset-vaatimukset-functional-requirements)
 * [Yleiset ei-toiminnalliset vaatimukset](#palveluun-liittyvät-ei-toiminnalliset-vaatimukset-non-functional-requirements)
 * [Palvelu MockUp](#palvelu-mockup-prototyyppi)
-* [Touchpoint](#touchpoint)
+* [Viestiyhteyskaavio](#viestiyhteyskaavio)
 * [Tärkeimmät ominaisuudet](#tärkeimmät-tunnistetut-ominaisuudet-features)
 * [Testitulokset](#testitulokset)
 
@@ -103,9 +103,9 @@ Opiskelija on saanut tilaajalta opinnäytetyön aiheen ja koulutusvastaavalta hy
 
 [Prototyyppi](https://www.fluidui.com/editor/live/preview/p_1ZpFEF9R2XMcveQ5ywTCd15eiHLAWEWP.1490647720120)
 
-## Touchpoint
+## Viestiyhteyskaavio
 
-
+![](https://github.com/ErolaT/ttos0100/blob/master/Viestiyhteyskaavio.PNG)
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
