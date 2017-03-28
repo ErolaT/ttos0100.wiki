@@ -4,28 +4,26 @@
 * Testitapauksen hyväksyjä: Teemu Testimies
 * Luontipvm : 26.02.2017
 
-Päivityshistoria
+### Päivityshistoria
 
-    versio 0.1 - 26.02.2017 - Narsuman - testitapaus luotu
+* versio 0.1 - 26.02.2017 - Hörö - testitapaus luotu
 
-# Testitapauksen kuvaus
+### Testitapauksen kuvaus
 
 Testataan sovelluksen kirjautumista
 
-# Lähde testille
-
-# Minkä pohjalta testi on suunniteltu?
+### Lähde testille
 
 Vaatimus:
 
 * REQ004 Sovellukseen täytyy kirjautua ensin ennen palautusta
 * NREQ002 Sovelluksen täytyy toimia kellonajasta riippumatta
 
-# Alkutilanne (Pre-state):
+### Alkutilanne (Pre-state):
 
 * Käyttäjällä on tunnukset luotuna
 
-# Testiaskeleet (Test Steps)
+### Testiaskeleet (Test Steps)
 
 1. Step
 * Käyttäjä siirtyy opinnäytetyön arviointityökalun etusivulle
@@ -36,14 +34,14 @@ Vaatimus:
 4. Step
 * Kättäjä on kirjautunut sovellukseen
 
-# Huomioitava testin aikana
+### Huomioitava testin aikana
 
 * Jos käyttäjä ei muista salasanaa voi käyttäjä palauttaa salasanan
 
-# Testin lopputilanne (End-State)
+### Testin lopputilanne (End-State)
 
 Testitulokset olivat positiiviset. Ei virheitä.
 
-# Testin tulos (Pass/Fail Criteria):
+### Testin tulos (Pass/Fail Criteria):
 
 * PASS
