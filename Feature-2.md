@@ -15,6 +15,8 @@ Vertaisopiskelija, ohjaaja 1 ja ohjaaja 2 lukevat läpi viimeisen version opinn�
 
 * Vertaisopiskelijana haluan että sovellus on helppo käyttää ja arvosana on sekä numerona että numeroa vastaava arvosana
 * Ohjaajina olemme sitä mieltä että numero ja vastaava arvosana täytyy näkyä
+* Haluamme(arvioijat) että sovelluksessa on varmistus annettavalle numerolle
+* Haluamme(arvioijat) kuittaus lähtee heti
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
@@ -24,10 +26,12 @@ Vertaisopiskelija, ohjaaja 1 ja ohjaaja 2 lukevat läpi viimeisen version opinn�
 
 * Sovelluksen täytyy ilmoittaa jos virhe tapahtuu
 * Sovelluksen täytyy kirjata arvosana heti palvelimelle
+* Sovelluksen täytyy lähettää arvosanasta kuittaus ja sähköposti opiskelijalle
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
 * Numeroa vastaava arvosana täytyy näkyä
+* Kuittauksessa ja sähköpostin lähetyksessä ei saa kestää 10 sekuntia pidempään
 
 ### Ominaisuuteen liittyvät rajaukset
 
