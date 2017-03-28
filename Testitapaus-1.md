@@ -31,7 +31,7 @@ Vaatimus:
 3. Step
 * Sovellus tunnistaa käyttäjän ja vertaa sitä JAMKin rekisteriin
 4. Step
-* Kättäjä on kirjautunut sovellukseen
+* Käyttäjä on kirjautunut sovellukseen
 
 ### Huomioitava testin aikana
 
