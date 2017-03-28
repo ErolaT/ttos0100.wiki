@@ -1,45 +1,49 @@
-Testitapaus ID : TCID1234
+# Testitapaus ID : TCID1234
 
-    Testitapauksen suunnittelija: xxxx
-    Testitapauksen hyväksyjä: xx
-    Luontipvm : 26.0x.20xx
+* Testitapauksen suunnittelija: Henkka Hörö
+* Testitapauksen hyväksyjä: Teemu Testimies
+* Luontipvm : 26.02.2017
 
 Päivityshistoria
 
-    versio 0.1 - 26.0x.20xx - Narsuman - testitapaus luotu
+    versio 0.1 - 26.02.2017 - Narsuman - testitapaus luotu
 
-Testitapauksen kuvaus
+# Testitapauksen kuvaus
 
-Mitä pyritään tarkistamaan/testaamaan?
-Lähde testille
+Testataan sovelluksen kirjautumista
 
-Minkä pohjalta testi on suunniteltu?
+# Lähde testille
 
-    vaatimus,ominaisuus,
+# Minkä pohjalta testi on suunniteltu?
 
-Alkutilanne (Pre-state):
+Vaatimus:
 
-    Mitä pitää olla valmiina ennen testin suorittamista?
+* REQ004 Sovellukseen täytyy kirjautua ensin ennen palautusta
+* NREQ002 Sovelluksen täytyy toimia kellonajasta riippumatta
 
-Testiaskeleet (Test Steps)
+# Alkutilanne (Pre-state):
 
-Askel ja odotettu tulos
+* Käyttäjällä on tunnukset luotuna
 
-    Step
-    Step
-    Step
-    Step
-    Step
-    Step
-    Step
-    Step
+# Testiaskeleet (Test Steps)
 
-Huomioitava testin aikana
+1. Step
+* Käyttäjä siirtyy opinnäytetyön arviointityökalun etusivulle
+2. Step
+* Käyttäjä syöttää käyttäjätunnuksen/sähköpostin ja salasanan
+3. Step
+* Sovellus tunnistaa käyttäjän ja vertaa sitä JAMKin rekisteriin
+4. Step
+* Kättäjä on kirjautunut sovellukseen
 
-    Huomio 1
+# Huomioitava testin aikana
 
-Testin lopputilanne (End-State)
-Testin "tuomio"/tulos (Pass/Fail Criteria):
+* Jos käyttäjä ei muista salasanaa voi käyttäjä palauttaa salasanan
 
-    PASS:
-    FAIL:
+# Testin lopputilanne (End-State)
+
+Testitulokset olivat positiiviset. Ei virheitä.
+
+# Testin tulos (Pass/Fail Criteria):
+
+* PASS
