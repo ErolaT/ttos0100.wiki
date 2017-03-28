@@ -1,45 +1,47 @@
-Testitapaus ID : TCID1234
+# Testitapaus ID : TCID1234
 
-    Testitapauksen suunnittelija: xxxx
-    Testitapauksen hyväksyjä: xx
-    Luontipvm : 26.0x.20xx
+* Testitapauksen suunnittelija: Henkka Hörö
+* Testitapauksen hyväksyjä: Teemu Testimies
+* Luontipvm : 6.03.2017
 
-Päivityshistoria
+### Päivityshistoria
 
-    versio 0.1 - 26.0x.20xx - Narsuman - testitapaus luotu
+* versio 0.1 - 6.03.2017 - Hörö - testitapaus luotu
 
-Testitapauksen kuvaus
+### Testitapauksen kuvaus
 
-Mitä pyritään tarkistamaan/testaamaan?
-Lähde testille
+Testataan työn arvioinnin onnistumista
 
-Minkä pohjalta testi on suunniteltu?
+### Lähde testille
 
-    vaatimus,ominaisuus,
+* [Feature 2 / Opinnäytetyön arviointi](https://github.com/ErolaT/ttos0100/wiki/Feature-2)
 
-Alkutilanne (Pre-state):
+### Alkutilanne (Pre-state):
 
-    Mitä pitää olla valmiina ennen testin suorittamista?
+* Sovellukseen on kirjauduttu arvioijana tai vertaisena
 
-Testiaskeleet (Test Steps)
+### Testiaskeleet (Test Steps)
 
-Askel ja odotettu tulos
+1. Step
+* Avataan "Anna arvosana" kohta
+2. Step
+* Avataan valikko
+3. Step
+* Valitaan arvosana
+4. Step
+* Varmistetaan arvosana
+5. Step
+* Arvosana kirjattu
 
-    Step
-    Step
-    Step
-    Step
-    Step
-    Step
-    Step
-    Step
+### Huomioitava testin aikana
 
-Huomioitava testin aikana
+* Nettiyhteys
+* Sovelluksen täytyy ilmoittaa jos arvosanan kirjaaminen ei onnistunut
 
-    Huomio 1
+### Testin lopputilanne (End-State)
 
-Testin lopputilanne (End-State)
-Testin "tuomio"/tulos (Pass/Fail Criteria):
+* Arvosanan kirjaaminen sujui ongelmitta
 
-    PASS:
-    FAIL:
+### Testin tulos (Pass/Fail Criteria):
+
+* PASS
